@@ -204,6 +204,10 @@ def show_menu(point, label,widget:QGridLayout,result_layout:QGridLayout,operator
                     label = QtWidgets.QLabel(f"action = {actios}",win)
 
                     button_layout.addWidget(label)
+            for i in range(size):
+                #row = []
+                t:QtWidgets.QLineEdit = operator.itemAtPosition(i, 0).widget()
+                t.setText("")
     except:
         print("what are you doing")
 def windowss(name, parent=None):
